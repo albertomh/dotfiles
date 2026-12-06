@@ -29,6 +29,7 @@ brew "zsh-history-substring-search"
 
 # dev
 brew "chezmoi"
+brew "cloc"
 brew "colima"      # Docker Desktop alternative; provides daemon, container runtime
 brew "docker-buildx"
 brew "docker-compose"
